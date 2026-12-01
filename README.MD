@@ -2,7 +2,7 @@
 <img src="https://i.imgur.com/t9XNQPQ.png" alt="hi">
 vee , abel , dioda 
 
-test
+kromer - limbus company VOIDSHARING!! yume/raiko ( or riako idk how it's spelt)
 
 he/him , vae/vaer/vaers/vaerself
 
