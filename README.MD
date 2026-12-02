@@ -9,7 +9,7 @@ he/him , vae/vaer/vaers/vaerself
 zapped creation vee copinglink, doubles int freely
 c+h sometiems ok unless with friends or afk
 
-[ata](https://kromersnail.atabook) [fluffle.cc](https://fluffle.cc/oa-002)
+[ata](https://kromersnail.atabook.org) [fluffle.cc](https://fluffle.cc/oa-002)
 
 before you ask, no , i do NOT have anything to do with the spawn drama, I am aware of it and I don't want to be a part of it.
   
